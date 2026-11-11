@@ -1,3 +1,14 @@
+> **CultureReset fork of [google/crosvm](https://github.com/google/crosvm).** The Chrome OS Virtual Machine Monitor - Mirror of https://chromium.googlesource.com/crosvm/crosvm/.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** BSD-3-Clause, from upstream. For updates and issues, use [upstream](https://github.com/google/crosvm).
+>
+> The upstream README follows unchanged.
+
+---
+
 # crosvm
 
 ![crosvm logo](./logo/logo_120.png)
